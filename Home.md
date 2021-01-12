@@ -10,14 +10,14 @@
 
 Для начала расчётов необходимо указать размеры ДСП, а именно длину и ширину в миллиметрах, и размер фрезы. Программа автоматически учитывает, что станок обрезает лист с краёв (10 мм). Под размером фрезы понимается расстояние в миллиметрах между двумя деталями на листе.
 
-<div style="text-align:center">
+<div align="center">
     <img src="https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/input_DSP.png" />
     <p>Поля ввода для листа ДСП</p>
 </div>
 
 Для выполнения расчётов необходимо указать параметры всех деталей. Деталь вводится в программу после указания её длины и ширины в миллиметрах, а также количества, при нажатии на кнопку «Добавить».
 
-<div style="text-align:center">
+<div align="center">
     <img src="https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/input_detail.png" />
     <p>Поля ввода для детали</p>
 </div>
@@ -26,14 +26,14 @@
 
 `Длина *  Ширина`; `Количество.`
 
-<div style="text-align:center">
+<div align="center">
     <img src="https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/my_details.png" />
     <p>Добавленные детали</p>
 </div>
 
 Для выполнения расчётов необходимо нажать на кнопку «Рассчитать». Результат появится во всплывающем окне.
 
-<div style="text-align:center">
+<div align="center">
     <img src="https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/result.png" />
     <p>Результат</p>
 </div>
