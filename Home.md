@@ -11,14 +11,14 @@
 Для начала расчётов необходимо указать размеры ДСП, а именно длину и ширину в миллиметрах, и размер фрезы. Программа автоматически учитывает, что станок обрезает лист с краёв (10 мм). Под размером фрезы понимается расстояние в миллиметрах между двумя деталями на листе.
 
 <div align="center">
-    <img src="https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/input_DSP.png" />
+    <img src="https://github.com/bkatya2001/RedLineProject/blob/master/docs/input_DSP.png" />
     <p>Поля ввода для листа ДСП</p>
 </div>
 
 Для выполнения расчётов необходимо указать параметры всех деталей. Деталь вводится в программу после указания её длины и ширины в миллиметрах, а также количества, при нажатии на кнопку «Добавить».
 
 <div align="center">
-    <img src="https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/input_detail.png" />
+    <img src="https://github.com/bkatya2001/RedLineProject/blob/master/docs/input_detail.png" />
     <p>Поля ввода для детали</p>
 </div>
 
@@ -27,14 +27,14 @@
 `Длина *  Ширина`; `Количество.`
 
 <div align="center">
-    <img src="https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/my_details.png" />
+    <img src="https://github.com/bkatya2001/RedLineProject/blob/master/docs/my_details.png" />
     <p>Добавленные детали</p>
 </div>
 
 Для выполнения расчётов необходимо нажать на кнопку «Рассчитать». Результат появится во всплывающем окне.
 
 <div align="center">
-    <img src="https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/result.png" />
+    <img src="https://github.com/bkatya2001/RedLineProject/blob/master/docs/result.png" />
     <p>Результат</p>
 </div>
 
@@ -43,20 +43,20 @@
 
 1.  Длина или ширина детали меньше или равны нолю или количество меньше 1.
 
-![err_1](https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/err_1.png)
+![err_1](https://github.com/bkatya2001/RedLineProject/blob/master/docs/err_1.png)
 
 ***
 2. В поле ввода указаны символы, не являющиеся цифрами.
 
- ![err](https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/err_2.png)
+ ![err](https://github.com/bkatya2001/RedLineProject/blob/master/docs/err_2.png)
 
 ***
 3. Фреза, длина или ширина листа ДСП меньше или равны нолю.
 
-![err](https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/err_3.png)
+![err](https://github.com/bkatya2001/RedLineProject/blob/master/docs/err_3.png)
 
 ***
 4. Среди введённых деталей есть такие, размеры которых превышают размер листа ДСП. Все данные необходимо ввести заново.
 
-![err](https://github.com/bkatya2001/RedLineProject/blob/feature/docs/docs/err_4.png)
+![err](https://github.com/bkatya2001/RedLineProject/blob/master/docs/err_4.png)
 ***
